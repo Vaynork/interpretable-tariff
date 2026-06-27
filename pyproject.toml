@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "interpretable-tariff"
+version = "0.1.0"
+description = "Interpretable one-way relativity tariff model for insurance pricing."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Vaynork" }]
+keywords = ["insurance", "pricing", "tariff", "glm", "actuarial", "interpretable", "responsible-ai"]
+classifiers = [
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Financial and Insurance Industry",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["interpretable_tariff"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
